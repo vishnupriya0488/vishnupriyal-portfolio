@@ -403,7 +403,7 @@ export const articles: Article[] = [
 
 export type CodingId = "leetcode" | "github" | "skillrack" | "hackerrank" | "kaggle" | "codechef";
 
-/** Add your full profile address to `url`. Empty means "link coming soon". */
+/** Only profiles with a real address are listed. */
 export const codingProfiles: {
   id: CodingId;
   name: string;
@@ -418,22 +418,14 @@ export const codingProfiles: {
     handle: "vishnupriya0488",
     blurb: "Code, queries and project files.",
   },
-  { id: "leetcode", name: "LeetCode", url: "", handle: "", blurb: "SQL and algorithm problems." },
-  { id: "skillrack", name: "SkillRack", url: "", handle: "", blurb: "Programming challenges and code tracks." },
-  { id: "hackerrank", name: "HackerRank", url: "", handle: "", blurb: "SQL and Python practice." },
-  { id: "kaggle", name: "Kaggle", url: "", handle: "", blurb: "Datasets and exploratory notebooks." },
-  { id: "codechef", name: "CodeChef", url: "", handle: "", blurb: "Contest problems that keep logic sharp." },
 ];
 
 export type SocialId = "linkedin" | "instagram" | "github" | "youtube" | "twitter";
 
-/** Add your profile address to `url`. Empty means "link coming soon". */
+/** Only networks with a real address are listed. */
 export const socials: { id: SocialId; name: string; url: string }[] = [
   { id: "linkedin", name: "LinkedIn", url: "https://www.linkedin.com/in/vishnupriya-l-6544442a1" },
-  { id: "instagram", name: "Instagram", url: "" },
   { id: "github", name: "GitHub", url: profile.github },
-  { id: "youtube", name: "YouTube", url: "" },
-  { id: "twitter", name: "Twitter / X", url: "" },
 ];
 
 export function pageHead(title: string, description: string) {

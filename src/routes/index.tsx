@@ -43,13 +43,13 @@ function Home() {
           <h1 className="font-extrabold leading-[0.95]">
             <motion.span
               variants={riseItem}
-              className="block text-[clamp(2.6rem,11vw,5.25rem)] lg:text-[clamp(2.6rem,5.6vw,4.75rem)]"
+              className="block text-[clamp(1.9rem,9.6vw,5.25rem)] lg:text-[clamp(2.4rem,4.6vw,4.25rem)]"
             >
               {profile.firstName}
             </motion.span>
             <motion.span
               variants={riseItem}
-              className="text-gradient block pb-2 text-[clamp(2rem,8.4vw,4rem)] lg:text-[clamp(2rem,4.2vw,3.5rem)]"
+              className="text-gradient block pb-2 text-[clamp(1.6rem,7.6vw,4rem)] lg:text-[clamp(2rem,4.2vw,3.5rem)]"
             >
               {profile.role}
             </motion.span>
